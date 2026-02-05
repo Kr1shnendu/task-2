@@ -1,0 +1,1 @@
+this is folder2/textfile1.txt file in folder2
